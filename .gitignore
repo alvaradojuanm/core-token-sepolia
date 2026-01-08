@@ -1,0 +1,14 @@
+# Dependencias
+cache/
+out/
+lib/
+
+# Variables sensibles
+.env
+.env.local
+
+# Sistema operativo
+.DS_Store
+
+# Foundry
+broadcast/
